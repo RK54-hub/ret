@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Live Tracking System</title>
+	<!-- Leaflet CSS -->
+	<link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+	<div id="info">Waiting for location...</div>
+	<div id="search-bar" style="position:absolute;top:60px;left:50%;transform:translateX(-50%);z-index:1100;background:#fff;padding:8px 16px;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,0.15);display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+		<input type="text" id="from-input" placeholder="From location..." style="padding:6px 10px;font-size:1rem;border-radius:4px;border:1px solid #ccc;min-width:180px;">
+		<input type="text" id="to-input" placeholder="To location..." style="padding:6px 10px;font-size:1rem;border-radius:4px;border:1px solid #ccc;min-width:180px;">
+		<button id="route-btn" style="padding:6px 14px;font-size:1rem;border-radius:4px;border:none;background:#136aec;color:#fff;cursor:pointer;">Show Route</button>
+		<button id="fix-location-btn" style="padding:6px 14px;font-size:1rem;border-radius:4px;border:none;background:#28a745;color:#fff;cursor:pointer;">Fix My Location</button>
+		<input type="text" id="location-input" placeholder="Search location..." style="padding:6px 10px;font-size:1rem;border-radius:4px;border:1px solid #ccc;min-width:180px;">
+		<button id="search-btn" style="padding:6px 14px;font-size:1rem;border-radius:4px;border:none;background:#007bff;color:#fff;cursor:pointer;">Search</button>
+	</div>
+	<div id="route-info" style="position:absolute;top:110px;left:50%;transform:translateX(-50%);z-index:1100;background:#fff;padding:8px 16px;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,0.15);display:none;gap:8px;align-items:center;">
+		<span id="distance"></span>
+		<span id="duration"></span>
+	</div>
+	<div id="map"></div>
+	<!-- Leaflet JS -->
+	<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+	<script src="script.js"></script>
+</body>
+</html>
